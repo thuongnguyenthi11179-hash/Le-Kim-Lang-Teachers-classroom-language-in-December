@@ -124,7 +124,7 @@ export function ListeningPractice({
             <p className="text-sm font-medium text-sky-700">
               Kỹ năng 1 · Listening Practice – Luyện Nghe
             </p>
-            <h3 className="font-display text-2xl font-bold text-slate-900">
+            <h3 className="font-display text-2xl font-bold text-blue-600">
               Nghe câu giao tiếp và chọn đáp án đúng
             </h3>
             <p className="text-base text-slate-600 leading-relaxed">
@@ -166,7 +166,7 @@ export function ListeningPractice({
       {/* 3-option multiple choice */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <h4 className="font-display text-lg font-semibold text-slate-900">
+          <h4 className="font-display text-lg font-semibold text-blue-600">
             Chọn câu thầy/cô vừa nghe được (3 phương án)
           </h4>
           {completedPreviously && (

@@ -181,7 +181,7 @@ export function ReadingPractice({
       {/* Question Prompt & Options */}
       <div className="space-y-4">
         <div>
-          <h4 className="font-display text-xl font-bold text-slate-900">{currentQ.prompt}</h4>
+          <h4 className="font-display text-xl font-bold text-blue-600">{currentQ.prompt}</h4>
           <p className="text-sm text-slate-600 mt-1">{currentQ.promptVi}</p>
         </div>
 

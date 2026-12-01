@@ -239,7 +239,7 @@ export function LessonDetailScreen({
                 <div className="lg:col-span-7 w-full min-w-0 flex flex-col justify-between space-y-5">
                   <div className="space-y-4">
                     <div>
-                      <h2 className="font-display text-xl font-bold text-slate-900">
+                      <h2 className="font-display text-xl font-bold text-blue-600">
                         Tình huống sử dụng trong lớp học
                       </h2>
                       <p className="text-base text-slate-700 mt-1 leading-relaxed">
@@ -248,7 +248,7 @@ export function LessonDetailScreen({
                     </div>
 
                     <div className="rounded-2xl border border-sky-100 bg-sky-50/50 p-4 space-y-3">
-                      <p className="text-sm font-semibold text-sky-900">
+                      <p className="text-sm font-semibold text-blue-700">
                         Nghe phát âm mẫu (ưu tiên giọng Anh–Mỹ)
                       </p>
                       <AudioPlayerBar text={lesson.english} />
@@ -272,7 +272,7 @@ export function LessonDetailScreen({
 
               {/* Direct Jump into 4 Skills */}
               <div className="space-y-3 pt-2 border-t border-slate-100">
-                <h3 className="font-display text-lg font-bold text-slate-900">
+                <h3 className="font-display text-lg font-bold text-blue-600">
                   Bắt đầu thực hành 4 kỹ năng cho câu này
                 </h3>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">

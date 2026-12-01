@@ -209,7 +209,7 @@ Hãy nhận xét sư phạm ngắn gọn (3-4 câu) bằng tiếng Việt:
           <p className="text-sm font-medium text-sky-700">
             Kỹ năng 4 · Writing Practice – Luyện Viết
           </p>
-          <h3 className="font-display text-2xl font-bold text-slate-900 mt-0.5">
+          <h3 className="font-display text-2xl font-bold text-blue-600 mt-0.5">
             Thực hành viết câu theo 3 dạng bài
           </h3>
         </div>

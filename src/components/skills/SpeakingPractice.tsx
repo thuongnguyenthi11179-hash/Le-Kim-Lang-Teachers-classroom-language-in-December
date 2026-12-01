@@ -395,7 +395,7 @@ Hãy phản hồi theo 2 phần rõ ràng:
           <p className="text-sm font-medium text-teal-700">
             Kỹ năng 2 · Speaking Practice – Luyện Nói
           </p>
-          <h3 className="font-display text-2xl font-bold text-slate-900 mt-0.5">
+          <h3 className="font-display text-2xl font-bold text-blue-600 mt-0.5">
             Listen – Record – Replay – Improve
           </h3>
           <p className="text-sm text-slate-600 mt-1">
@@ -681,7 +681,7 @@ Hãy phản hồi theo 2 phần rõ ràng:
       {/* Teacher Self-Evaluation Rubric to honestly record Speaking progress */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-4">
         <div>
-          <h4 className="font-display text-lg font-bold text-slate-900">
+          <h4 className="font-display text-lg font-bold text-blue-600">
             Bảng kiểm tự đánh giá Luyện nói
           </h4>
           <p className="text-sm text-slate-600 mt-0.5">
