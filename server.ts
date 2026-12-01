@@ -17,8 +17,8 @@ const SESSION_SECRET =
     : crypto.randomBytes(32).toString('hex');
 
 const LESSON_SENTENCES: Record<number, string> = {
-  1: 'Well done!',
-  2: 'Great job!',
+  1: 'Good performance!',
+  2: 'Excellent work!',
   3: 'Nice try!',
   4: "Don't worry. You can do it!",
   5: "I'm proud of you!",
