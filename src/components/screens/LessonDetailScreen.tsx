@@ -183,7 +183,7 @@ export function LessonDetailScreen({
 
         {/* 5 Segmented Tabs */}
         <div
-          className="flex flex-wrap items-center gap-1.5 rounded-2xl bg-slate-100 p-1.5"
+          className="flex flex-wrap items-center gap-2 rounded-2xl bg-red-50/80 border border-red-100 p-2"
           role="tablist"
           aria-label="Các phần trong bài học"
         >
@@ -196,10 +196,10 @@ export function LessonDetailScreen({
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveTab(tab.id)}
-                className={`min-h-[42px] flex-1 sm:flex-none rounded-xl px-4 py-2 text-sm font-semibold whitespace-nowrap transition-colors cursor-pointer ${
+                className={`min-h-[42px] flex-1 sm:flex-none rounded-xl px-4 py-2 text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                   active
-                    ? 'bg-white text-sky-900 shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'bg-red-800 text-white shadow-inner ring-2 ring-red-300 font-bold'
+                    : 'btn-3d-red'
                 }`}
               >
                 {tab.done ? '✓ ' : ''}
