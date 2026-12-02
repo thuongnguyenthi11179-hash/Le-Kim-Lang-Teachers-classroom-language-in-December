@@ -55,7 +55,7 @@ export function exportTeacherHandbookDoc(): void {
         <table class="lessons-table">
           <thead>
             <tr>
-              <th style="width: 8%;">Bài</th>
+              <th style="width: 8%;">Câu</th>
               <th style="width: 32%;">Khẩu lệnh Tiếng Anh</th>
               <th style="width: 25%;">Phiên âm quốc tế (IPA)</th>
               <th style="width: 35%;">Ý nghĩa & Tình huống sư phạm</th>
@@ -87,7 +87,7 @@ export function exportTeacherHandbookDoc(): void {
         ${LESSONS.map(
           (l) => `
           <div style="margin-bottom: 20px; border-bottom: 1px dashed #bbb; padding-bottom: 15px;">
-            <h3 style="color: #0369A1; margin-bottom: 4px;">Bài ${l.id}: ${l.english} – ${l.situationTitleVi}</h3>
+            <h3 style="color: #0369A1; margin-bottom: 4px;">Câu ${l.id}: ${l.english} – ${l.situationTitleVi}</h3>
             <p><b>Phiên âm:</b> ${l.ipa} | <b>Mẹo phát âm:</b> ${l.pronunciationTipVi}</p>
             <p><b>Hội thoại mẫu giữa Giáo viên và Học sinh:</b></p>
             <ul>
@@ -210,7 +210,7 @@ export function exportPresentationSlides(): void {
         (l, i) => `
         <div class="slide">
           <div class="slide-header">
-            <div class="slide-school">Khẩu lệnh Lớp học – Bài ${l.id} / 10</div>
+            <div class="slide-school">Khẩu lệnh Lớp học – Câu ${l.id} / 10</div>
             <div class="slide-num">Slide ${i + 2} / ${LESSONS.length + 1}</div>
           </div>
           <div class="slide-body">

@@ -84,7 +84,7 @@ export function LessonDetailScreen({
       return;
     }
     setCompletionBanner(
-      `Chúc mừng thầy/cô đã hoàn thành 100% Bài ${lesson.id} ("${lesson.english}")! Kết quả đã được lưu.`
+      `Chúc mừng thầy/cô đã hoàn thành 100% Câu ${lesson.id} ("${lesson.english}")! Kết quả đã được lưu.`
     );
   };
 
@@ -127,7 +127,7 @@ export function LessonDetailScreen({
 
         <div className="flex items-center gap-2">
           <span className="text-sm font-mono tabular-nums text-slate-600">
-            Bài {lesson.id}/10 · Tiến độ {progress.completionPercentage}%
+            Câu {lesson.id}/10 · Tiến độ {progress.completionPercentage}%
           </span>
           {lesson.id < LESSONS.length && (
             <button
@@ -147,7 +147,7 @@ export function LessonDetailScreen({
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-5">
           <div>
             <p className="text-sm font-semibold text-sky-700">
-              Bài {lesson.id} · {lesson.weekTitle}
+              Câu {lesson.id} · {lesson.weekTitle}
             </p>
             <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">
               {lesson.english}
@@ -385,7 +385,7 @@ export function LessonDetailScreen({
               onClick={() => setActiveTab('overview')}
               className="text-sm font-semibold text-slate-600 hover:text-sky-800 cursor-pointer"
             >
-              ← Quay lại Giới thiệu bài {lesson.id}
+              ← Quay lại Giới thiệu câu {lesson.id}
             </button>
 
             <div className="flex items-center gap-2">
@@ -426,7 +426,7 @@ export function LessonDetailScreen({
                   className="btn-3d-teal min-h-[42px] inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold cursor-pointer"
                 >
                   <Sparkles className="h-4 w-4" />
-                  <span>Học tiếp Bài {lesson.id + 1}</span>
+                  <span>Học tiếp Câu {lesson.id + 1}</span>
                 </button>
               )}
             </div>

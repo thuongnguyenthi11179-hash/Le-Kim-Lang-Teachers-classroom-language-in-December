@@ -168,7 +168,7 @@ export function WelcomeScreen({
                   return (
                     <li key={id} className="py-2.5 flex items-baseline justify-between gap-4">
                       <span className="font-display text-base font-bold text-slate-900">
-                        Bài {lesson.id}. {lesson.english}
+                        Câu {lesson.id}. {lesson.english}
                       </span>
                       <span className="text-sm text-slate-600 text-right">{lesson.vietnamese}</span>
                     </li>

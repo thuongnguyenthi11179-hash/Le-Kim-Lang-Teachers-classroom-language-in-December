@@ -145,7 +145,7 @@ export function PracticeZoneScreen({
               >
                 {LESSONS.map((l) => (
                   <option key={l.id} value={l.id}>
-                    Bài {l.id}: {l.english}
+                    Câu {l.id}: {l.english}
                   </option>
                 ))}
               </select>
@@ -264,7 +264,7 @@ export function PracticeZoneScreen({
                 >
                   <div className="space-y-1">
                     <p className="text-xs font-semibold text-sky-700">
-                      Bài {m.lessonId}: {lesson.english} · Kỹ năng:{' '}
+                      Câu {m.lessonId}: {lesson.english} · Kỹ năng:{' '}
                       {m.skill === 'listening'
                         ? 'Luyện Nghe'
                         : m.skill === 'reading'

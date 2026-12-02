@@ -90,7 +90,7 @@ export function ListeningPractice({
       userAnswer: shuffledListening.options[idx],
       expectedAnswer: shuffledListening.options[shuffledListening.correctIndex],
       feedback: passed ? 'Excellent listening!' : 'Nice try! Listen again.',
-      prompt: `Nghe câu tiếng Anh bài ${lesson.id}`,
+      prompt: `Nghe câu tiếng Anh (Câu ${lesson.id})`,
     });
   };
 

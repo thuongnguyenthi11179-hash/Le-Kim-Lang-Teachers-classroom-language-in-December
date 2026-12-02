@@ -310,7 +310,7 @@ export function AdminTeacherDetailScreen({
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-slate-600 border-b border-slate-200">
               <tr>
-                <th className="py-2.5 px-4 font-semibold">Bài</th>
+                <th className="py-2.5 px-4 font-semibold">Câu</th>
                 <th className="py-2.5 px-4 font-semibold">Câu tiếng Anh</th>
                 <th className="py-2.5 px-3 font-semibold text-center">Nghe</th>
                 <th className="py-2.5 px-3 font-semibold text-center">Nói</th>

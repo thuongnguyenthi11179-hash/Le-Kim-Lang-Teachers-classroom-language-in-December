@@ -95,7 +95,7 @@ export function TeacherDashboardScreen({
                 Hello, Teacher! Ready to speak English today?
               </h1>
               <p className="text-base text-slate-600">
-                Nhiệm vụ tiếp theo: <strong>Bài {continueLesson.id} – &ldquo;{continueLesson.english}&rdquo;</strong> ({continueLesson.vietnamese})
+                Nhiệm vụ tiếp theo: <strong>Câu {continueLesson.id} – &ldquo;{continueLesson.english}&rdquo;</strong> ({continueLesson.vietnamese})
               </p>
             </div>
 
@@ -106,7 +106,7 @@ export function TeacherDashboardScreen({
                 className="btn-3d-primary inline-flex min-h-[50px] items-center gap-2 rounded-2xl px-6 py-3 text-base font-bold whitespace-nowrap cursor-pointer"
               >
                 <PlayCircle className="h-5 w-5" aria-hidden="true" />
-                <span>Tiếp tục học Bài {continueLesson.id}</span>
+                <span>Tiếp tục học Câu {continueLesson.id}</span>
               </button>
               <button
                 type="button"
@@ -329,7 +329,7 @@ export function TeacherDashboardScreen({
               >
                 <IllustratedFrame
                   src={lesson.image}
-                  alt={`Bài ${lesson.id}: ${lesson.english}`}
+                  alt={`Câu ${lesson.id}: ${lesson.english}`}
                   title={lesson.english}
                   aspectClass="aspect-[4/3]"
                 />
@@ -337,7 +337,7 @@ export function TeacherDashboardScreen({
                 <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2 text-xs text-slate-500">
-                      <span>Bài {lesson.id} · Tuần {lesson.week}</span>
+                      <span>Câu {lesson.id} · Tuần {lesson.week}</span>
                       <span className={`font-mono tabular-nums ${st.textClass}`}>{pct}%</span>
                     </div>
                     <h3 className="font-display text-xl font-bold text-slate-900">

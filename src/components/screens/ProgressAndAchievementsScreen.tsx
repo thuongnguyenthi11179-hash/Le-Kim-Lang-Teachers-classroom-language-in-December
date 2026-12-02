@@ -165,7 +165,7 @@ export function ProgressAndAchievementsScreen({
               <table className="w-full text-left text-sm">
                 <thead className="bg-slate-50 text-slate-600 border-b border-slate-200">
                   <tr>
-                    <th className="py-3 px-4 font-semibold">Bài</th>
+                    <th className="py-3 px-4 font-semibold">Câu</th>
                     <th className="py-3 px-4 font-semibold">Câu tiếng Anh</th>
                     <th className="py-3 px-3 font-semibold text-center">Nghe</th>
                     <th className="py-3 px-3 font-semibold text-center">Nói</th>
@@ -234,7 +234,7 @@ export function ProgressAndAchievementsScreen({
             </h2>
             {(workspace?.attempts || []).length === 0 ? (
               <p className="text-sm text-slate-500">
-                Chưa có lượt làm bài nào được ghi nhận. Thầy/cô hãy mở Bài 1 để bắt đầu nhé!
+                Chưa có lượt làm bài nào được ghi nhận. Thầy/cô hãy mở Câu 1 để bắt đầu nhé!
               </p>
             ) : (
               <div className="divide-y divide-slate-100">
@@ -245,7 +245,7 @@ export function ProgressAndAchievementsScreen({
                   >
                     <div>
                       <p className="font-semibold text-slate-900">
-                        Bài {att.lessonId} ·{' '}
+                        Câu {att.lessonId} ·{' '}
                         {att.skill === 'listening'
                           ? 'Luyện Nghe'
                           : att.skill === 'speaking'
