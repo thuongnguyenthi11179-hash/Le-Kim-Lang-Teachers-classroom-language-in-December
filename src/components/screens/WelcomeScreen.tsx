@@ -91,7 +91,7 @@ export function WelcomeScreen({
       <section className="space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <div>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-blue-600">
               Học thật mỗi ngày với đầy đủ 4 kỹ năng
             </h2>
             <p className="text-base text-slate-600 mt-1">
@@ -147,7 +147,7 @@ export function WelcomeScreen({
       {/* Preview of 10 Official Sentences grouped by 4 weeks */}
       <section className="space-y-6">
         <div>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-blue-600">
             Lộ trình 10 câu giao tiếp Tháng 12 (4 tuần gợi ý)
           </h2>
           <p className="text-base text-slate-600 mt-1">
