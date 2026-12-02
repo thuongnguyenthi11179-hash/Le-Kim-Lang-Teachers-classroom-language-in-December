@@ -29,7 +29,7 @@ export function WelcomeScreen({
                 />
                 <div>
                   <p className="text-sm sm:text-base font-bold text-sky-950 uppercase tracking-wide">
-                    Trường Tiểu học Lê Kim Lăng
+                    TRƯỜNG TIỂU HỌC LÊ KIM LĂNG-PHƯỜNG HÒA XUÂN-TP ĐÀ NẴNG
                   </p>
                   <p className="text-xs sm:text-sm font-semibold text-sky-700">
                     Tháng 12/2026 · Happy Classroom – Positive Communication
