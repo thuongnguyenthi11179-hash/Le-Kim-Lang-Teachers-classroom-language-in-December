@@ -91,7 +91,7 @@ export function TeacherDashboardScreen({
                   : `Xin chào thầy/cô ${profile.fullName}!`}{' '}
                 · {profile.professionalGroup} · Mã: {profile.teacherId}
               </p>
-              <h1 className="font-display text-2xl sm:text-4xl font-extrabold text-slate-900">
+              <h1 className="font-display text-2xl sm:text-4xl font-extrabold text-orange-600">
                 Hello, Teacher! Ready to speak English today?
               </h1>
               <p className="text-base text-slate-600">
